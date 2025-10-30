@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/amazon-prime/static/css/main.2c465292.css",
+    "main.js": "/amazon-prime/static/js/main.200b0e75.js",
+    "static/media/6158425.gif": "/amazon-prime/static/media/6158425.902c13e15f4d793611ac.gif",
+    "static/media/icons8-youtube-94.png": "/amazon-prime/static/media/icons8-youtube-94.d4224227cb8a9d57a75a.png",
+    "index.html": "/amazon-prime/index.html",
+    "main.2c465292.css.map": "/amazon-prime/static/css/main.2c465292.css.map",
+    "main.200b0e75.js.map": "/amazon-prime/static/js/main.200b0e75.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2c465292.css",
+    "static/js/main.200b0e75.js"
+  ]
+}

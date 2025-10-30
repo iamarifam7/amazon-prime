@@ -1,0 +1,59 @@
+@media screen and (min-width:480px) {
+.back{
+    background-image: url(./images/6158425.gif);
+    /* background-color: aqua; */
+    padding: 300px;
+    background-size: 100% 100%;
+}
+.card1 :hover{
+    box-shadow: 10px 5px 10px rgb(27, 57, 78);
+    animation: zoom-in-zoom-out 3s ease infinite;
+}
+/* @keyframes zoom-in-zoom-out {
+  0% {
+      transform: scale(1, 1);
+    }
+    50% {
+      transform: scale(0.9,0.9);
+    }
+    100% {
+      transform: scale(1, 1);
+    }
+  } */
+
+  .arif1{
+    margin-top: -100px;
+  }
+.footer img{
+  transition: 0.5s;
+}
+.arif2{
+  margin-top: 100px;
+  margin-left: -150px;
+}
+.arif3{
+  margin-top: 100px;
+margin-left: -90px;
+}
+.arif4{
+  margin-top: 100px;
+  margin-left: -100px; 
+}
+.arif5{
+  margin-top: 210px;
+  margin-left: -170px;
+}
+.arif6{
+  margin-top: 210px;
+margin-left: -530px;
+}
+.arif7{
+  margin-top: 210px;
+  margin-left: -70px; 
+}
+.arif8{
+ padding: 10px;
+ margin-top: 30px;
+  margin-left: 270px;
+}
+}
